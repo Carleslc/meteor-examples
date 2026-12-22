@@ -13,7 +13,7 @@
     "bootstrap": "^4.0.0-beta.2",
     "classnames": "^2.2.6",
     "jquery": "^3.5.0",
-    "meteor-node-stubs": "^1.0.0",
+    "meteor-node-stubs": "^1.2.33",
     "popper.js": "^1.16.0",
     "react": "^16.12.0",
     "react-dom": "^16.12.0"
